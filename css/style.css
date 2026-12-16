@@ -1,0 +1,21 @@
+:root{--ink:#14324a;--accent:#ffc53d;--paper:#f6f8fa}
+body{background:var(--paper);color:var(--ink);display:flex;flex-direction:column;min-height:100vh}
+main{flex:1}
+h1,h2,h3,.navbar-brand{font-family:'Bricolage Grotesque',sans-serif;font-weight:800}
+h3{font-size:1.2rem}
+.navbar,.band,footer{background:var(--ink);color:#fff}
+.nav-link.active{border-bottom:3px solid var(--accent)}
+.band{padding:3rem 0}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem)}
+section{padding-top:2.5rem;padding-bottom:1rem}
+.btn-accent,.btn-accent:hover{background:var(--accent);color:var(--ink);font-weight:700;white-space:nowrap}
+.btn-accent:hover{filter:brightness(.93)}
+.search{display:flex;gap:.5rem;flex-wrap:wrap}
+.search input{flex:1;min-width:200px}
+.box{background:#fff;padding:1.5rem;border-radius:12px;height:100%}
+.box i{font-size:2rem}
+.job{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;background:#fff;border-left:6px solid var(--accent);padding:1rem 1.25rem;margin-bottom:.75rem}
+.job span{margin-right:1rem}
+.job[hidden]{display:none}
+footer{padding:2rem 0;margin-top:2rem}
+footer a{color:var(--accent)}
